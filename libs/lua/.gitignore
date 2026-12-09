@@ -1,0 +1,10 @@
+# Bundled vendor specific module
+/dist/
+
+# LuaRocks installs and packages
+/lua_modules/
+/.luarocks/
+*.rock
+
+# Coverage
+luacov.*.out

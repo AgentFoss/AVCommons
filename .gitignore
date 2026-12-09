@@ -1,0 +1,15 @@
+# Repo-wide ignores only. Each library has its own .gitignore in libs/<language>/.
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Personal editor settings
+.idea/
+.vscode/
+*.swp
+*~
+
+# Local secrets
+.env
