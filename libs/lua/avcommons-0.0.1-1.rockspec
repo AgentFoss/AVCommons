@@ -6,6 +6,5 @@ build = {
   type = "builtin",
   modules = {
     ["avcommons"] = "src/avcommons/init.lua",
-    ["avcommons_abstractions"] = "src/avcommons_abstractions/init.lua",
   },
 }
