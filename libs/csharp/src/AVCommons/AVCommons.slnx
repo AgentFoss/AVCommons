@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/core/">
+    <Project Path="AVCommons.Abstractions/AVCommons.Abstractions.csproj" />
+    <Project Path="AVCommons/AVCommons.csproj" />
+  </Folder>
+  <Folder Name="/vendors/" />
+</Solution>
